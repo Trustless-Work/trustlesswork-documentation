@@ -77,7 +77,7 @@ theme:
     alignment: left
   language-switcher: minimal
 logo:
-  dark: docs/assets/logo-dark.png
+  dark: assets/logo-11d570a0.png
   light: docs/assets/logo-light.png
   height: 20
   right-text: Docs

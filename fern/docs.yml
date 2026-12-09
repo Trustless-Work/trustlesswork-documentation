@@ -1,10 +1,18 @@
 instances:
-- url: trustless-work.docs.buildwithfern.com
+  - url: trustless-work.docs.buildwithfern.com
 title: Trustless Work | Documentation
 layout:
   searchbar-placement: header
   page-width: full
   tabs-placement: header
+  switcher-placement: header
+  header-position: fixed
+  disable-header: false
+  hide-nav-links: false
+  breadcrumbs:
+    current-page: true
+  changelog-layout: timeline
+  api-reference-layout: cards
 tabs:
   home:
     display-name: Docs
@@ -13,45 +21,41 @@ tabs:
     display-name: API Reference
     icon: puzzle
 navigation:
-- tab: home
-  layout:
-  - section: Get started
-    contents:
-    - page: Welcome
-      path: docs/pages/welcome.mdx
-      icon: fa-duotone fa-house
-    - page: Edit your docs
-      path: docs/pages/editing-your-docs.mdx
-      icon: fa-duotone fa-pen-to-square
-    - page: Write content
-      path: docs/pages/writing-content.mdx
-      icon: fa-duotone fa-file-lines
-    - page: Set up navigation
-      path: docs/pages/navigation.mdx
-      icon: fa-duotone fa-sitemap
-    - page: Customize your docs
-      path: docs/pages/customization.mdx
-      icon: fa-duotone fa-palette
-    - page: Support
-      path: docs/pages/support.mdx
-      icon: fa-duotone fa-headset
-  - section: Changelog
-    contents:
-    - changelog: docs/changelog
-- tab: API Reference
-  layout:
-  - section: Overview
-    contents:
-    - page: API reference
-      path: docs/pages/api-reference-overview.mdx
-      icon: fa-duotone fa-book
-  - api: 👋🏼 Trustless Work Core API — All Endpoints (Unified)
-    slug: 👋-🏼-trustless-work-core-api-all-endpoints-unified
-    flattened: true
-navbar-links:
-- type: filled
-  text: Edit
-  url: https://dashboard.buildwithfern.com
+  - tab: home
+    layout:
+      - section: Get started
+        contents:
+          - page: Welcome
+            path: docs/pages/welcome.mdx
+            icon: fa-duotone fa-house
+          - page: Edit your docs
+            path: docs/pages/editing-your-docs.mdx
+            icon: fa-duotone fa-pen-to-square
+          - page: Write content
+            path: docs/pages/writing-content.mdx
+            icon: fa-duotone fa-file-lines
+          - page: Set up navigation
+            path: docs/pages/navigation.mdx
+            icon: fa-duotone fa-sitemap
+          - page: Customize your docs
+            path: docs/pages/customization.mdx
+            icon: fa-duotone fa-palette
+          - page: Support
+            path: docs/pages/support.mdx
+            icon: fa-duotone fa-headset
+      - section: Changelog
+        contents:
+          - changelog: docs/changelog
+  - tab: API Reference
+    layout:
+      - section: Overview
+        contents:
+          - page: API reference
+            path: docs/pages/api-reference-overview.mdx
+            icon: fa-duotone fa-book
+      - api: 👋🏼 Trustless Work Core API — All Endpoints (Unified)
+        slug: 👋-🏼-trustless-work-core-api-all-endpoints-unified
+        flattened: true
 colors:
   accent-primary:
     light: '#006EE6'
@@ -68,18 +72,46 @@ colors:
 theme:
   page-actions: toolbar
   footer-nav: minimal
+  tabs:
+    style: default
+    alignment: left
+  language-switcher: minimal
 logo:
   dark: docs/assets/logo-dark.png
   light: docs/assets/logo-light.png
   height: 20
+  right-text: Docs
 favicon: docs/assets/favicon.png
 css:
-- styles.css
-- docs/assets/onboarding-theme.css
-- ./styles/brand.css
+  - styles.css
+  - docs/assets/onboarding-theme.css
+  - ./styles/brand.css
 typography:
   headingsFont:
     name: Space Grotesk
   bodyFont:
     name: Space Grotesk
 ai-search: {}
+navbar-links:
+  - type: outlined
+    text: BackOffice
+    href: https://backoffice.trustlesswork.com
+  - type: outlined
+    text: Website
+    href: https://trustlesswork.com
+footer-links:
+  x: https://x.com/TrustlessWork
+  instagram: https://www.instagram.com/trustlesswork
+  discord: https://discord.gg/esRNnP5tHP
+  linkedin: https://www.linkedin.com/company/trustlesswork/posts/?feedView=all
+page-actions:
+  default: ask-ai
+settings:
+  dark-mode-code: true
+  search-text: "Ask AI"
+metadata:
+  og:site_name: "Trustless Work Documentation"
+  og:description: "Escrow Infrastructure for Stablecoins"
+  og:dynamic: true
+  twitter:card: summary
+  twitter:site: TrustlessWork
